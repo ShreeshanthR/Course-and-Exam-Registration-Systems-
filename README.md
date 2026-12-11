@@ -1,8 +1,8 @@
 # Course-Reservation-and-Exam-registration-systems
 
-# Reg No:
-# Name:
-# Date:
+# Reg No: 212225040411
+# Name: SHREESHANTH R
+# Date: 30-11-2026
 
 
 # AIM:
@@ -31,6 +31,8 @@ UML is the modeling toolkit that you can use to build your diagrams. Use cases a
 Stick figures represent actors in the process, and the actor's participation in the system is modeled with a line between the actor and use case.
 # UML use case diagrams are ideal for:
 
+<img width="761" height="546" alt="image" src="https://github.com/user-attachments/assets/d3cc3c63-3455-4127-a6ac-b19349246f5b" />
+
 Representing the goals of system-user interactions
 
 Defining and organizing functional requirements in a system
@@ -46,6 +48,9 @@ Specifying the context and requirements of a system
 
 
 # CLASS DIAGRAM
+
+<img width="766" height="547" alt="image" src="https://github.com/user-attachments/assets/f020c83b-2ff3-4b1e-bf76-356be2add594" />
+
 
 The Unified Modeling Language (UML) can help you model systems in various ways. One of the more popular types in UML is the class diagram. Popular
 
@@ -63,6 +68,9 @@ Create detailed charts that…
 
 # COMMUNICTION DIAGRAM:
 
+<img width="1034" height="906" alt="comm" src="https://github.com/user-attachments/assets/28a46472-c685-4344-b5a2-20239d85a0a3" />
+
+
 A communication diagram offers the same information as a sequence diagram, but while a sequence diagram emphasizes the time and order of events, a communication diagram emphasizes the messages exchanged between objects in an application. Sequence diagrams can fall short of offering the "big picture."
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
@@ -71,6 +79,9 @@ Communication diagrams offer benefits similar to sequence diagrams, but they wil
 
 
 # PACKAGE DIAGRAM:
+
+<img width="1920" height="1080" alt="Screenshot 2026-11-03 142022" src="https://github.com/user-attachments/assets/f9eb1d3a-6846-459d-9375-acef6035f87b" />
+
 
 Package diagrams are structural diagrams used to show the organization and arrangement of various model elements in the form of packages. A package is a grouping of related UML elements, such as diagrams, documents, classes, or even other packages. Each element is nested within the package, which is depicted as a file folder within the diagram, then arranged hierarchically within the diagram. Package diagrams are most commonly used to provide a visual
 
@@ -87,6 +98,9 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 # ACTIVITY DIAGRAM:
 
+<img width="879" height="863" alt="activ" src="https://github.com/user-attachments/assets/2d02dca4-8f61-410d-8fe9-3cdb6f136e72" />
+
+
 The Unified Modeling Language includes several subsets of diagrams, including structure diagrams, interaction diagrants, and behavior diagrams. Activity diagrams, along with use case and state machine diagrams, are considered behavior diagrams because they describe what must happen in the system being modeled.
 
 Stakeholders have many issues to manage, so it's important to communicate with clarity and brevity. Activity diagrams help people on the business and development sides of an organization come together to understand the same process and behavior.
@@ -102,6 +116,9 @@ Describe the steps performed in a UML use case.
 
 
 # SEQUENCE DIAGRAM
+
+<img width="912" height="767" alt="sequ" src="https://github.com/user-attachments/assets/b08a0a8d-929a-4602-b7e0-b39c8aa6ec3e" />
+
 
 A sequence diagram is a type of intera jon diagram because it describes how- and in what order a group of objects works together. These diagrams are used by software developers and business professionals to understand requirements for
 
